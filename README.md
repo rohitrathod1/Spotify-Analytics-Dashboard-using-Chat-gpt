@@ -5,7 +5,7 @@ This repository contains a collection of real-world data analytics and visualiza
 
 Each project focuses on solving practical problems using **data-driven insights, dashboards, and visual storytelling**.
 
-> 📌 Note: Every project has its own **separate detailed README file** inside its folder for complete explanation, implementation steps, and insights.
+> 📌 Note: Every project has its own **separate detailed README file** inside its folder for complete explanation, implementation steps, and insights....
 
 ---
 
